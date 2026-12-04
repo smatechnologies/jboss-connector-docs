@@ -13,6 +13,14 @@ tags:
 
 ## 26
 
+### 26.2.1
+
+2026 November
+
+#### Fixes
+
+:eight_spoked_asterisk: **CON-2406**: Corrected CVE-2026-59888 vulnerability by updating the jackson-databind library to version 2.18.9.
+
 ### 26.2.0
 
 2026 May
